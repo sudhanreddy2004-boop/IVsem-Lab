@@ -141,4 +141,10 @@ Together, they help entrepreneurs find valuable opportunities and build successf
 
 
 ---
+## 👍 Like this Article?
 
+Click the link and react 👍 if you liked it:  
+[👍 Like this article](https://github.com/kRamu81/IVsem-Lab/issues/1)
+
+Likes so far:  
+![GitHub issue reactions](https://img.shields.io/github/issues/detail/reactions/kRamu81/IVsem-Lab/1?style=social)
