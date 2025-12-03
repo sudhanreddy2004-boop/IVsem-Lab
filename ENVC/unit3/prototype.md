@@ -1,3 +1,12 @@
+
+
+
+PAIR–1 (Exact SAME answer – 100% same)
+
+Q1: Explain the concept of prototyping and Minimum Viable Product in entrepreneurship.
+
+Q2: Discuss about the prototyping and Minimum Viable Product.
+
 # Concept of Prototyping and Minimum Viable Product (MVP) in Entrepreneurship
 
 In entrepreneurship, **prototyping** and **Minimum Viable Product (MVP)** are crucial concepts used to develop and validate business ideas efficiently.
