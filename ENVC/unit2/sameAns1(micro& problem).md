@@ -1,12 +1,12 @@
-Great — here is the ONE SINGLE 10-MARK ANSWER that you can safely write for BOTH questions:
+🎯 You can write THIS SAME ANSWER for BOTH:
 
-✔ “Macro-problem & Industry Perspective” OR
+✔ “Macro-problem & industry perspective”
 
-✔ “Problem Identification & Customer Validation”
+✔ “Problem identification & customer validation”
 
-This answer is universal, fits both questions, and is written in simple exam language (R23 10M standard).
-You can memorize only this and confidently answer either question.
+100% safe and correct for exam.
 
+If you want, I can now give the common answer for trends & customer segmentation also.
 
 ---
 
@@ -142,12 +142,3 @@ Together, they help entrepreneurs find valuable opportunities and build successf
 
 ---
 
-🎯 You can write THIS SAME ANSWER for BOTH:
-
-✔ “Macro-problem & industry perspective”
-
-✔ “Problem identification & customer validation”
-
-100% safe and correct for exam.
-
-If you want, I can now give the common answer for trends & customer segmentation also.
