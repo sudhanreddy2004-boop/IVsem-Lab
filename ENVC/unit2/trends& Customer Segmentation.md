@@ -111,3 +111,5 @@ Trends help identify new opportunities, while segmentation and persona validatio
 Together, they guide businesses to create solutions that match market needs and future demand.
 
 ---
+### 👀 Total Views:
+![Views](https://komarev.com/ghpvc/?username=kRamu81&repo=IVsem-Lab&label=Views&color=blue&style=flat)
