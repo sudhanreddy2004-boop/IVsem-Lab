@@ -16,7 +16,7 @@ This principle bridges the gap between classical and quantum physics, showing th
 λ = h/p
 
 Where:  
-- \( λ\ )= wavelength of the electron  
+- \( λ \)= wavelength of the electron  
 - \( h \) = Planck’s constant  
 - \( p \) = momentum of the electron  
 
