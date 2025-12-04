@@ -13,12 +13,10 @@ This principle bridges the gap between classical and quantum physics, showing th
 - This proves that **electrons behave like waves**, showing diffraction and interference.  
 - This wave behavior is described by the **de Broglie wavelength** formula:
 
-\[
-\lambda = \frac{h}{p}
-\]
+λ = h/p
 
 Where:  
-- \( \lambda \) = wavelength of the electron  
+- \( λ\ )= wavelength of the electron  
 - \( h \) = Planck’s constant  
 - \( p \) = momentum of the electron  
 
