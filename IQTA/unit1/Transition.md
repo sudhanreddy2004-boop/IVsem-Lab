@@ -64,7 +64,8 @@ It explains atomic and subatomic phenomena that classical physics could not expl
 ---
 
 # Diagram: Transition from Classical to Quantum Physics
-# Diagram: Transition from Classical to Quantum Physics
+
+
 
 ```plaintext
 ┌─────────────────────────────────────────────────────────────────────────────┐
