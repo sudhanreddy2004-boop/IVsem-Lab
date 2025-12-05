@@ -1,3 +1,5 @@
+![Repo Views](https://komarev.com/ghpvc/?username=kRamu81&repo=IVsem-Lab)
+
 # India’s Education and Research Ecosystem in Quantum Technologies & Its Global Potential (5 Marks – Exam Version)
 
 India is rapidly building a strong ecosystem for quantum science through education, research, and national-level initiatives.
