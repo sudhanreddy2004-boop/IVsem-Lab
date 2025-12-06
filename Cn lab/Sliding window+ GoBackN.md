@@ -100,7 +100,7 @@ If a frame is lost → Go-Back-N retransmission occurs
 
 Step 4: Repeat until all frames are delivered.
 
-
+```
 Enter number of frames to send: 7
 Enter window size: 3
 
@@ -118,3 +118,4 @@ Receiver: Enter frame number to drop (-1 for no drop): -1
 Receiver: All frames received successfully.
 
 All frames sent successfully using Go-Back-N ARQ.
+```
