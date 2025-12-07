@@ -1,7 +1,5 @@
 
 # ⭐ Distance Vector Routing Algorithm – CN Lab (JNTUA R23)
-### Simple, Exam-Ready, and Viva-Friendly  
-(Complete Program + Input + Output + Explanation + Viva)
 
 ---
 
@@ -109,13 +107,9 @@ Routers exchange their tables periodically until no more changes occur.
 
 1. Router knows only its direct neighbors
 
-
 2. Routers exchange distance vectors
 
-
 3. Router updates table using:
-
-
 
 ⭐ Bellman–Ford Formula
 ```
