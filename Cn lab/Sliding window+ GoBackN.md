@@ -4,50 +4,6 @@
 This is the complete lab-ready program with explanation, output, and viva notes.
 
 ---
-
-## ✅ C Program
-
-```c
-#include <stdio.h>
-
-int main() {
-    int frames, window, i, drop;
-
-    printf("Enter number of frames to send: ");
-    scanf("%d", &frames);
-
-    printf("Enter window size: ");
-    scanf("%d", &window);
-
-    int sent = 0;
-
-    while (sent < frames) {
-        printf("\nSender: Sending frames ");
-
-        // Send frames within window
-        for (i = sent; i < sent + window && i < frames; i++) {
-            printf("%d ", i);
-        }
-
-        printf("\nReceiver: Enter the frame number to drop (-1 for no drop): ");
-        scanf("%d", &drop);
-
-        // If all frames received
-        if (drop == -1) {
-            printf("Receiver: All frames received successfully.\n");
-            sent += window;       // Slide the window
-        } else {
-            printf("Receiver: Frame %d is lost!\n", drop);
-            printf("Sender: Go-Back-N → Resending frames from %d onwards.\n", drop);
-            sent = drop;          // Go back to lost frame
-        }
-    }
-
-    printf("\nAll frames sent successfully using Go-Back-N ARQ.\n");
-
-    return 0;
-}
-```
 Explanation (Very Important for Viva & Lab Record)
 
 ✔ 1. What is Sliding Window?
@@ -100,6 +56,52 @@ If a frame is lost → Go-Back-N retransmission occurs
 
 Step 4: Repeat until all frames are delivered.
 
+---
+
+## ✅ C Program
+
+```c
+#include <stdio.h>
+
+int main() {
+    int frames, window, i, drop;
+
+    printf("Enter number of frames to send: ");
+    scanf("%d", &frames);
+
+    printf("Enter window size: ");
+    scanf("%d", &window);
+
+    int sent = 0;
+
+    while (sent < frames) {
+        printf("\nSender: Sending frames ");
+
+        // Send frames within window
+        for (i = sent; i < sent + window && i < frames; i++) {
+            printf("%d ", i);
+        }
+
+        printf("\nReceiver: Enter the frame number to drop (-1 for no drop): ");
+        scanf("%d", &drop);
+
+        // If all frames received
+        if (drop == -1) {
+            printf("Receiver: All frames received successfully.\n");
+            sent += window;       // Slide the window
+        } else {
+            printf("Receiver: Frame %d is lost!\n", drop);
+            printf("Sender: Go-Back-N → Resending frames from %d onwards.\n", drop);
+            sent = drop;          // Go back to lost frame
+        }
+    }
+
+    printf("\nAll frames sent successfully using Go-Back-N ARQ.\n");
+
+    return 0;
+}
+```
+Output 
 ```
 Enter number of frames to send: 7
 Enter window size: 3
