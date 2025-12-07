@@ -1,3 +1,9 @@
+# ⚠️ Bro, This is My Own Way — Not ChatGPT.  
+### I Practiced This Using CodeChef 💻🔥
+
+(You can put your program or notes below)
+
+
 # ⭐ Dijkstra’s Algorithm – Complete CN Lab Record (JNTUA R23)
 
 This file contains:
