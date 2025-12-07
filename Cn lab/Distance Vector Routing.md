@@ -1,5 +1,3 @@
-# ⚠️ Bro, This is My Own Way — Not ChatGPT  
-### I Practiced This Using CodeChef 💻🔥
 
 # ⭐ Distance Vector Routing Algorithm – CN Lab (JNTUA R23)
 ### Simple, Exam-Ready, and Viva-Friendly  
