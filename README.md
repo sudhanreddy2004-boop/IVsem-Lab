@@ -21,8 +21,6 @@ We aim to make learning **interactive, open-source, and practical** 🚀
 | **AI** | Artificial Intelligence experiments, Python notebooks, and mini-projects. |
 | **Tinkering** | DIY hardware & creative project ideas. |
 | **OS** | Operating Systems programs and reports. |
-| **ESD** | Embedded Systems Design experiments. |
-| **CRT** | Campus Recruitment Training materials. |
 | **DBMS** | Database Management Systems exercises. |
 
 ---
