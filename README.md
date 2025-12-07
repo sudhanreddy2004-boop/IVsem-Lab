@@ -1,11 +1,11 @@
-# 🌟 Vsem-Lab — Collaborative Learning & Innovation Lab
+# 🌟 IV, V sem-Lab — Collaborative Learning
 
-Welcome to **Vsem-Lab**, a collaborative space for students to **learn, build, and share** projects across multiple domains like **Computer Networks**, **Artificial Intelligence (AI)**, **Tinkering**, and more!
+Welcome to **sem-Lab**, a collaborative space for students to **learn, build, and share** projects across multiple domains like **Computer Networks**, **Artificial Intelligence (AI)**, **Tinkering**, and more!
 
 ---
 
 ## 🧩 About the Repository
-This repository is designed for V Semester students to:
+This repository is designed for IV,V Semester students to:
 - Practice and submit lab programs.
 - Collaborate on innovative mini-projects.
 - Learn modern tech skills through peer contributions.
@@ -43,4 +43,3 @@ git push origin feature-yourname-topic
 
 
 
-thanks
