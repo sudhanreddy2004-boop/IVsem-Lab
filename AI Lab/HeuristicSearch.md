@@ -5,23 +5,21 @@
 ---
 
 ## ✅ Python Code – Full Program
-
-```python
+```
 def heuristic_search(graph, h, start, goal):
     open_list = [start]
     visited = []
 
     while open_list:
-        # Select node with smallest heuristic value
+        # Pick node with smallest heuristic value
         node = min(open_list, key=lambda x: h[x])
         open_list.remove(node)
         visited.append(node)
 
         if node == goal:
-            print("Visited:", visited)
+            print("\nVisited Order:", visited)
             return
 
-        # Add neighbors
         for neigh in graph[node]:
             if neigh not in visited:
                 open_list.append(neigh)
@@ -30,51 +28,60 @@ def heuristic_search(graph, h, start, goal):
 
 
 # ----- MAIN -----
-n = int(input("Nodes: "))
-nodes = input("Node names: ").split()
-
-graph = {node: [] for node in nodes}
+graph = {}
 h = {}
 
-print("Heuristics:")
-for node in nodes:
-    h[node] = int(input(f"{node}: "))
+n = int(input("Enter number of nodes: "))
 
-print("Adjacency (space separated neighbors):")
-for node in nodes:
-    graph[node] = input(f"{node}: ").split()
+print("Enter node names:")
+nodes = []
+for i in range(n):
+    nodes.append(input().strip())
 
-start = input("Start: ")
-goal = input("Goal: ")
+print("\nEnter adjacency list:")
+for node in nodes:
+    graph[node] = input(f"Neighbors of {node} (space separated): ").split()
+
+print("\nEnter heuristic values:")
+for node in nodes:
+    h[node] = int(input(f"Heuristic of {node}: "))
+
+start = input("\nEnter start node: ").strip()
+goal = input("Enter goal node: ").strip()
 
 heuristic_search(graph, h, start, goal)
 ```
-
 Sample Input:
 ```
-Nodes: 5
-Node names: A B C D E
+Enter number of nodes: 5
+Enter node names:
+A
+B
+C
+D
+E
 
-Heuristics:
+Enter adjacency list:
+Neighbors of A (space separated): B C
+Neighbors of B (space separated): D
+Neighbors of C (space separated): E
+Neighbors of D (space separated):
+Neighbors of E (space separated):
+
+Enter heuristic values:
 A: 7
 B: 4
-C: 6
-D: 2
+C: 2
+D: 6
 E: 0
 
-Adjacency (space separated neighbors):
-A: B C
-B: D
-C: D E
-D: E
-E:
+Enter start node: A
+Enter goal node: E
 
-Start: A
-Goal: E
 ```
 Sample Output:
 ```
-Visited: ['A', 'B', 'D', 'E']
+Visited Order: ['A', 'C', 'E']
 ```
 ---
 Explanation (Short & Exam-Ready)
