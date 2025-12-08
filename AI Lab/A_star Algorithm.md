@@ -63,7 +63,8 @@ goal = input("Goal node: ")
 
 A_star(graph, start, goal, h)
 ```
-
+Sample Input 
+```
 Enter number of nodes: 5
 Enter node names: A B C D E
 
