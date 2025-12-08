@@ -5,7 +5,7 @@
 ---
 
 ## ✅ Python Code – Full Program
-```
+```python
 def heuristic_search(graph, h, start, goal):
     open_list = [start]
     visited = []
