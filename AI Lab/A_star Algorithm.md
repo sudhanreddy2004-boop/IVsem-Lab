@@ -1,4 +1,4 @@
-# ⚠️ Bro, This is Modified This Code From StackOverflow 💻🔥
+Note: Code originally taken from StackOverflow and modified for lab practice.
 
 # ⭐ A* Search Algorithm – Python Program  
 ### (Perfect for JNTUA R23 – AI Lab Exam)
