@@ -151,3 +151,12 @@ Faster than BFS/DFS
 Uses heuristic → reaches goal quickly
 
 Guaranteed optimal if heuristic is admissible
+
+---
+## 💬 Found an issue or bug?
+
+If you find any mistake in code, output, or explanation —  
+please open a GitHub issue or comment below.  
+I will get notified immediately and fix it as soon as possible.
+
+[Report a Problem](https://github.com/kRamu81/IVsem-Lab/issues/new)
