@@ -1,0 +1,42 @@
+from collections import deque
+def bfs(g,s):
+    dq=deque([s])
+    v=set()
+    while dq:
+        n=dq.popleft()
+        if n not in v:
+            print(n,end="-->")
+            v.add(n)
+            for nei in g[n]:
+                if nei not in v:
+                    dq.append(nei)
+    print()
+    return 
+def dfs(g,s,v=None):
+    if v is None:
+        v=set()
+    print(s,end="-->")
+    v.add(s)
+    for nei in g[s]:
+        if nei not in v:
+            dfs(g,nei,v)
+
+    return 
+g={
+    "a":["b","c"],
+    "b":["d"],
+    "c":[],
+    "d":[]
+}
+while True:
+    print("1.bfs\n2.dfs\n3.exit")
+    ch=int(input())
+    if ch==1:
+        s=input()
+        bfs(g,s)
+    elif ch==2:
+        s=input()
+        dfs(g,s)
+        print()
+    else:
+        exit();
