@@ -19,9 +19,10 @@ def solve(col, board):
     for row in range(8):
         if is_safe(board, row, col):
             board[col] = row
-            if solve(col + 1, board):
+            if solve(col + 1, board):#recursive
                 return True
-    return False
+            board[col] = -1 #backtrack
+    return False #no row possible in column
 
 board = [-1] * 8
 solve(0, board)
