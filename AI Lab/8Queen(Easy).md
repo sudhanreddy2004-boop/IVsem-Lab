@@ -68,6 +68,9 @@ places queen if safe
 moves to next column
 
 backtracks automatically
+---
+Note: based on Learn Lab Exam point view 8 Queen
+---
 
 ```python
 # ---------- N Queens Full Working Code ----------
